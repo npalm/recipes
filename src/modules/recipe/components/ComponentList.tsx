@@ -361,9 +361,6 @@ export function ComponentInstructionList({
                     <ChevronRight className="h-4 w-4 text-muted-foreground" />
                   )}
                   <span className="font-semibold">{component.name}</span>
-                  <span className="text-sm text-muted-foreground">
-                    {t('recipe.stepsCountLabel', { count: component.instructions.length })}
-                  </span>
                 </div>
                 <div className="flex items-center gap-2">
                   {componentCompletedCount > 0 && (

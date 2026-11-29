@@ -18,9 +18,9 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:bd95a06ac14acfbba40e90de8f25dcd2372d28e26dc8365ebcc3848d68548a89
+  content_hash: sha256:369495a8cee8c0bab3bd1cca9e77e3d35c510250f4794ac5a2e5e8d1e539412f
 local_deployed_files:
 - .agents/skills/add-recipe
 - .agents/skills/add-recipe/SKILL.md
 local_deployed_file_hashes:
-  .agents/skills/add-recipe/SKILL.md: sha256:bd95a06ac14acfbba40e90de8f25dcd2372d28e26dc8365ebcc3848d68548a89
+  .agents/skills/add-recipe/SKILL.md: sha256:369495a8cee8c0bab3bd1cca9e77e3d35c510250f4794ac5a2e5e8d1e539412f

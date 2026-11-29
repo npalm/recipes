@@ -67,6 +67,7 @@
     "showHighlight": "Bekijk foto {number}: {title}"
   },
   "recipe": {
+    "cookedOn": "Gekookt op",
     "title": "Recept",
     "recipes": "Recepten",
     "ingredients": "Ingrediënten",
@@ -105,7 +106,7 @@
     "parts": "onderdelen",
     "tipsAndNotes": "Tips & Notities",
     "inspiredBy": "Geïnspireerd door",
-    "created": "Aangemaakt",
+    "created": "Geplaatst",
     "lastUpdated": "Laatst bijgewerkt",
     "originalServes": "Origineel recept voor {count} personen",
     "clearCheckedItems": "Wis {count} aangevinkte item(s)",
@@ -119,7 +120,6 @@
     "viewImage": "Bekijk afbeelding {number}",
     "viewFull": "Bekijk volledig recept",
     "itemsCount": "{count} item(s)",
-    "stepsCountLabel": "{count} stap(pen)",
     "decreaseServings": "Verlaag porties",
     "increaseServings": "Verhoog porties",
     "markStepComplete": "Markeer stap {number} als voltooid",

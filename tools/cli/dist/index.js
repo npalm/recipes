@@ -984,7 +984,8 @@ var recipeFrontmatterSchema = z.object({
   headerImageRotation: z.boolean().default(true),
   sources: z.array(recipeSourceSchema).default([]),
   createdAt: z.string(),
-  updatedAt: z.string().optional()
+  updatedAt: z.string().optional(),
+  cookedOn: z.array(z.iso.date()).optional()
 });
 var validateCommand = new Command3("validate").description("Validate recipe markdown files").argument("[path]", "Path to recipe file or directory", "content/recipes").option("-s, --strict", "Enable strict validation").option("--fix", "Attempt to fix common issues (not yet implemented)").option("--json", "Output results as JSON").action(validateRecipes);
 async function validateFile(filePath, options) {

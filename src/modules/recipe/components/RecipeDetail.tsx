@@ -13,7 +13,7 @@ import {
   Layers,
   Hourglass,
 } from 'lucide-react';
-import { useTranslations } from 'next-intl';
+import { useFormatter, useTranslations } from 'next-intl';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -39,6 +39,7 @@ interface RecipeDetailProps {
  */
 export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
   const t = useTranslations();
+  const format = useFormatter();
   const difficulty = getDifficultyConfig(t)[recipe.difficulty];
   const [servings, setServings] = useState(recipe.servings);
   const [cookingModeOpen, setCookingModeOpen] = useState(false);
@@ -68,6 +69,28 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
   const handlePrint = () => {
     window.print();
   };
+
+  const cookingDates = recipe.cookedOn?.length ? (
+    <Card className="mt-6 border-0 shadow-sm">
+      <CardContent className="p-6">
+        <h2 className="mb-3 flex items-center gap-2 text-lg font-semibold">
+          <Calendar className="h-5 w-5 text-muted-foreground" aria-hidden="true" />
+          {t('recipe.cookedOn')}
+        </h2>
+        <ul className="flex flex-wrap gap-2">
+          {[...new Set(recipe.cookedOn)].sort().map(date => (
+            <li key={date}>
+              <Badge variant="secondary">
+                <time dateTime={date}>
+                  {format.dateTime(new Date(date), { dateStyle: 'long', timeZone: 'UTC' })}
+                </time>
+              </Badge>
+            </li>
+          ))}
+        </ul>
+      </CardContent>
+    </Card>
+  ) : null;
 
   return (
     <article className="mx-auto max-w-5xl">
@@ -266,6 +289,8 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
               </Card>
             )}
 
+            {cookingDates}
+
             {/* Sources */}
             {recipe.sources.length > 0 && (
               <Card className="mt-6 border-0 shadow-sm">
@@ -344,6 +369,8 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
                 </CardContent>
               </Card>
             )}
+
+            {cookingDates}
 
             {/* Sources */}
             {recipe.sources.length > 0 && (

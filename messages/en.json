@@ -67,6 +67,7 @@
     "showHighlight": "Show photo {number}: {title}"
   },
   "recipe": {
+    "cookedOn": "Cooked on",
     "title": "Recipe",
     "recipes": "Recipes",
     "ingredients": "Ingredients",
@@ -105,7 +106,7 @@
     "parts": "parts",
     "tipsAndNotes": "Tips & Notes",
     "inspiredBy": "Inspired by",
-    "created": "Created",
+    "created": "Posted",
     "lastUpdated": "Last updated",
     "originalServes": "Original recipe serves {count}",
     "clearCheckedItems": "Clear {count} checked item(s)",
@@ -119,7 +120,6 @@
     "viewImage": "View image {number}",
     "viewFull": "View full recipe",
     "itemsCount": "{count} item(s)",
-    "stepsCountLabel": "{count} step(s)",
     "decreaseServings": "Decrease servings",
     "increaseServings": "Increase servings",
     "markStepComplete": "Mark step {number} as complete",
