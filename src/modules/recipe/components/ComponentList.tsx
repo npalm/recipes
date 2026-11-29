@@ -150,6 +150,7 @@ export function ComponentIngredientList({
             <div key={component.name} className="rounded-lg border bg-card">
               <button
                 onClick={() => toggleExpanded(component.name)}
+                aria-expanded={isExpanded}
                 className="flex w-full items-center justify-between p-4 text-left transition-colors hover:bg-muted/50"
               >
                 <div className="flex items-center gap-2">
@@ -352,6 +353,7 @@ export function ComponentInstructionList({
             <div key={component.name} className="rounded-xl border bg-card">
               <button
                 onClick={() => toggleExpanded(component.name)}
+                aria-expanded={isExpanded}
                 className="flex w-full items-center justify-between p-4 text-left transition-colors hover:bg-muted/50"
               >
                 <div className="flex items-center gap-2">
