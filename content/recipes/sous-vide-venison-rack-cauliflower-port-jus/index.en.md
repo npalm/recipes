@@ -9,6 +9,7 @@ totalTime: 170
 difficulty: hard
 tags: ["main course", "game", "venison", "sous vide", "autumn"]
 images: ["venison-rack-enhanced-67027b00-5fda-4f12-948a-9d262abea9f0.jpg"]
+cookedOn: ["2026-11-22"]
 createdAt: "2026-11-23"
 ---
 

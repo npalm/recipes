@@ -10,6 +10,7 @@ tags: ["sous vide", "veal", "langoustine", "main course", "gourmet"]
 images: 
   - veal-cheeks-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-01-16"]
 createdAt: "2026-01-18"
 ---
 

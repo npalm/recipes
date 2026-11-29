@@ -10,6 +10,7 @@ tags: ["sous vide", "kalfsvlees", "langoustine", "hoofdgerecht", "gastronomisch"
 images: 
   - veal-cheeks-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-01-16"]
 createdAt: "2026-01-18"
 ---
 

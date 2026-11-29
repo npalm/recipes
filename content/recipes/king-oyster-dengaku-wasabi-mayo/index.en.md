@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["starter", "oyster-mushroom", "sous-vide", "miso", "wasabi", "radish", "japanese"]
 images: ["king-oyster-dengaku-enhanced-14652544-164b-4ac9-917d-dc2caeb681ec.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-06-07"]
 createdAt: "2026-06-07"
 ---
 

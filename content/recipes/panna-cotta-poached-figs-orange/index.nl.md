@@ -9,6 +9,7 @@ waitTime: 360
 difficulty: easy
 tags: ["nagerecht", "panna cotta", "vijgen", "sinaasappel"]
 images: ["karnemel-panna-cotta-enhanced-04d92599-0774-4515-8dfe-487085a40f2a.jpg"]
+cookedOn: ["2026-11-14"]
 createdAt: "2026-11-14"
 ---
 

@@ -8,6 +8,7 @@ cookTime: 10
 difficulty: hard
 tags: ["starter", "scallops", "espuma", "Japanese", "French"]
 images: ["scallops-enhanced-b54f064e-61a0-4d27-a85d-ae18f21eff91.jpg"]
+cookedOn: ["2026-11-22"]
 createdAt: "2026-11-23"
 ---
 

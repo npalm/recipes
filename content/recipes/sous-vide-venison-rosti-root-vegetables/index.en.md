@@ -8,6 +8,7 @@ cookTime: 65
 difficulty: medium
 tags: ["main course", "game", "venison", "sous vide"]
 images: ["hert-enhanced-ddeb690d-0c27-45fa-a436-05602117f714.jpg"]
+cookedOn: ["2026-11-14"]
 createdAt: "2026-11-14"
 ---
 

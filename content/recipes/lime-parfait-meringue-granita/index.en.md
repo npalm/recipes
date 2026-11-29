@@ -11,6 +11,7 @@ difficulty: medium
 tags: ["dessert", "lime", "parfait", "meringue", "mango", "passionfruit"]
 images: ["lime-parfait-mango-granita-artistic.jpg"]
 headerImageRotation: false
+cookedOn: ["2026-05-23"]
 createdAt: "2026-05-23"
 ---
 

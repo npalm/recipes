@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["voorgerecht", "bijgerecht", "tempura", "garnalen", "broccoli", "miso", "japans"]
 images:
   - tempura-prawn-broccoli-artistic.jpg
+cookedOn: ["2026-10-17"]
 createdAt: "2026-10-16"
 ---
 

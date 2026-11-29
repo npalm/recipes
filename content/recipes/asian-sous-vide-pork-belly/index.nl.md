@@ -13,6 +13,7 @@ images: ["pork-belly-enhanced-2220a4db-7090-4b97-822b-cb92c2f40e1e.jpg"]
 sources:
   - url: "https://recipes.anovaculinary.com/recipe/sous-vide-pork-belly"
     title: "Sous Vide Pork Belly — Anova"
+cookedOn: ["2026-11-26"]
 createdAt: "2026-11-26"
 ---
 

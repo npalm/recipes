@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["hoofdgerecht", "tonijn", "sous-vide", "zoete-aardappel", "gember", "broccoli"]
 images: ["silky-tuna-enhanced-9d0b5f21-da3e-4c60-b604-3ac2000d6d74.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-06-07"]
 createdAt: "2026-06-07"
 ---
 

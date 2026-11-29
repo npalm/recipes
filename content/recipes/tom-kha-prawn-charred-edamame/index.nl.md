@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["soep", "gamba", "tom-kha", "kokosmelk", "edamame", "sous-vide", "thais"]
 images: ["tom-kha-prawn-artistic.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-06-07"]
 createdAt: "2026-06-07"
 ---
 

@@ -10,6 +10,7 @@ tags: ["voorgerecht", "zeevruchten", "coquilles", "pittig"]
 images:
   - scallops-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-01-16"]
 createdAt: "2026-01-18"
 ---
 

@@ -43,6 +43,7 @@ export interface RecipeMetadata {
   sources: RecipeSource[];
   createdAt: string;
   updatedAt?: string;
+  cookedOn?: string[];
 }
 
 /**

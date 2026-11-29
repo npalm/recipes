@@ -75,6 +75,7 @@ export const recipeFrontmatterSchema = z.object({
   sources: z.array(recipeSourceSchema).default([]),
   createdAt: z.string(),
   updatedAt: z.string().optional(),
+  cookedOn: z.array(z.iso.date()).optional(),
 });
 
 /**

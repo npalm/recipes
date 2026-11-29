@@ -8,6 +8,7 @@ cookTime: 15
 difficulty: medium
 tags: ["salmon", "sous-vide", "japanese", "main", "noodles"]
 images: ["salmon-artistic.jpg"]
+cookedOn: ["2026-05-31"]
 createdAt: "2026-05-31"
 ---
 

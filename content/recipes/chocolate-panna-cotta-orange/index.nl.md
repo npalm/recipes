@@ -10,6 +10,7 @@ difficulty: medium
 tags: ["dessert", "chocolade", "sinaasappel", "panna cotta", "italiaans"]
 images: ["panna-cotta-chock-enhanced-271d7eaa-bc60-4106-ad99-d36f9d585f59.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-01-24"]
 createdAt: "2026-01-25"
 ---
 

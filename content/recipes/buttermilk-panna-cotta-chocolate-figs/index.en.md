@@ -10,6 +10,7 @@ totalTime: 400
 difficulty: medium
 tags: [dessert, panna cotta, chocolate, figs]
 images: ["panna-cotta-enhanced-ded4b9d1-8852-4d0c-a9c9-48b899b2f9a7.jpg"]
+cookedOn: ["2026-11-28"]
 createdAt: "2026-11-29"
 ---
 

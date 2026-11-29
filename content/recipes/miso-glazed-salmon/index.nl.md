@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["zalm", "soba", "miso", "wok"]
 images: 
   - miso-glazed-salmon-artistic.jpg
+cookedOn: ["2026-10-05"]
 createdAt: "2026-10-04"
 ---
 

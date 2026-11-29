@@ -10,6 +10,7 @@ tags: ["voorgerecht", "espuma", "moleculair", "kokos", "bloemkool"]
 images: 
   - bloemkool-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-01-24"]
 createdAt: "2026-01-25"
 ---
 

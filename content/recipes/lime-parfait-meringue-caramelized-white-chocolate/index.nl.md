@@ -11,6 +11,7 @@ tags: ["dessert", "limoen", "parfait", "meringue", "witte chocolade"]
 images: 
   - lime-parfait-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-02-07"]
 createdAt: "2026-02-08"
 ---
 
