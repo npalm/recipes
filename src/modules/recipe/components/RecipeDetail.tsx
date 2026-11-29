@@ -232,7 +232,7 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Ingredients sidebar */}
           <div className="lg:col-span-4">
-            <Card className="sticky top-24 border-0 shadow-sm">
+            <Card className="border-0 shadow-sm">
               <CardContent className="p-6">
                 <h2 className="mb-6 flex items-center gap-2 text-xl font-semibold">
                   <Layers className="h-5 w-5 text-primary" />
@@ -321,7 +321,7 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Ingredients sidebar */}
           <div className="lg:col-span-4">
-            <Card className="sticky top-24 border-0 shadow-sm">
+            <Card className="border-0 shadow-sm">
               <CardContent className="p-6">
                 <h2 className="mb-6 flex items-center gap-2 text-xl font-semibold">
                   <ChefHat className="h-5 w-5 text-primary" />
