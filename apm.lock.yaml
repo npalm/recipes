@@ -1,0 +1,26 @@
+lockfile_version: '1'
+dependencies: []
+deployments:
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/add-recipe
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/add-recipe/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:bd95a06ac14acfbba40e90de8f25dcd2372d28e26dc8365ebcc3848d68548a89
+local_deployed_files:
+- .agents/skills/add-recipe
+- .agents/skills/add-recipe/SKILL.md
+local_deployed_file_hashes:
+  .agents/skills/add-recipe/SKILL.md: sha256:bd95a06ac14acfbba40e90de8f25dcd2372d28e26dc8365ebcc3848d68548a89

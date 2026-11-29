@@ -48,3 +48,7 @@ tools/cli/node_modules/
 # Local image studio drafts and generation history
 /.local/image-enhancements/
 /.pnpm-store/
+
+
+# APM dependencies
+apm_modules/

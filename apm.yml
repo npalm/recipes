@@ -1,0 +1,7 @@
+name: recipes
+version: 1.0.0
+description: Author recipes for the Recipes site.
+targets:
+  - codex
+  - antigravity
+  - copilot
