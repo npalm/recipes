@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["soup", "prawn", "tom-kha", "coconut-milk", "edamame", "sous-vide", "thai"]
 images: ["tom-kha-prawn-artistic.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-06-07"]
 createdAt: "2026-06-07"
 ---
 

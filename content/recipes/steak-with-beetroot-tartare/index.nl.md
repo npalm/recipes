@@ -10,6 +10,7 @@ tags: ["wild", "ree", "hoofdgerecht", "sous vide", "gastronomisch"]
 images: 
   - ree-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-01-24"]
 createdAt: "2026-01-24"
 ---
 

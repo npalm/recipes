@@ -9,6 +9,7 @@ difficulty: medium
 tags: ["starter", "side-dish", "tempura", "prawns", "broccoli", "miso", "japanese"]
 images:
   - tempura-prawn-broccoli-artistic.jpg
+cookedOn: ["2026-10-17"]
 createdAt: "2026-10-16"
 ---
 

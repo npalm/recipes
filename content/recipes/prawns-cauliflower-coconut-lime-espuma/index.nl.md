@@ -8,6 +8,7 @@ cookTime: 35
 difficulty: hard
 tags: ["tussengerecht", "gamba", "bloemkool", "espuma"]
 images: ["prawns-enhanced-98e90d76-9c6e-46f9-a91d-d784b1121b92.jpg"]
+cookedOn: ["2026-11-28"]
 createdAt: "2026-11-29"
 ---
 

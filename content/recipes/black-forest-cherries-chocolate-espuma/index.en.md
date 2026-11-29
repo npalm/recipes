@@ -10,6 +10,7 @@ difficulty: medium
 tags: ["dessert", "chocolate", "cherries", "espuma", "siphon"]
 images: ["black-forest-artistic.jpg"]
 headerImageRotation: true
+cookedOn: ["2026-06-07"]
 createdAt: "2026-06-07"
 ---
 

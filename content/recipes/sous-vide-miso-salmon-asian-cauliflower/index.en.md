@@ -9,6 +9,7 @@ tags: ["main", "fish", "salmon", "sous-vide", "asian", "miso"]
 images:
   - miso-salmon-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-03-22"]
 createdAt: "2026-03-22"
 ---
 

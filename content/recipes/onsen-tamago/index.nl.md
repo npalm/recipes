@@ -9,6 +9,7 @@ waitTime: 45
 difficulty: easy
 tags: ["ei", "japans", "voorgerecht", "sous-vide", "dashi"]
 images: ["onsen-tamago-artistic.jpg"]
+cookedOn: ["2026-05-31"]
 createdAt: "2026-05-31"
 ---
 

@@ -11,6 +11,7 @@ tags: ["main course", "vegetarian", "celeriac", "mushrooms", "shallots"]
 images: 
   - celeriac-steak-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-02-07"]
 createdAt: "2026-02-08"
 ---
 

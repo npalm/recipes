@@ -8,6 +8,7 @@ cookTime: 15
 difficulty: medium
 tags: ["zalm", "sous-vide", "japans", "hoofdgerecht", "noedels"]
 images: ["salmon-artistic.jpg"]
+cookedOn: ["2026-05-31"]
 createdAt: "2026-05-31"
 ---
 

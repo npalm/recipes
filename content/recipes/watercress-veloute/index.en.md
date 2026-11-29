@@ -11,6 +11,7 @@ images: ["watercress-veloute-enhanced-2e65171e-86c0-4d2c-b599-20067f6d63b4.jpg"]
 sources:
   - url: "https://www.tastingtable.com/1529096/quality-greens-watercress-soup/"
     title: "The Quality Of Greens Makes All The Difference With Watercress Soup (Tasting Table)"
+cookedOn: ["2026-11-28"]
 createdAt: "2026-11-29"
 ---
 

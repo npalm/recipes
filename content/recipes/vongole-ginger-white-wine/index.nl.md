@@ -8,6 +8,7 @@ cookTime: 15
 difficulty: easy
 tags: ["voorgerecht", "vis en zeevruchten", "vongole", "gember", "miso", "Japans"]
 images: ["vongole-enhanced-7c7b64a6-f011-4349-9331-12f79669f76a.jpg"]
+cookedOn: ["2026-11-14"]
 createdAt: "2026-11-14"
 ---
 

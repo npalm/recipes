@@ -11,6 +11,7 @@ images: ["pheasant-enhanced-249c357c-61ac-4057-81d6-59dd8e25b1b3.jpg"]
 sources:
   - url: "https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry"
     title: "What is a safe internal temperature for cooking meat and poultry?"
+cookedOn: ["2026-11-28"]
 createdAt: "2026-11-29"
 ---
 

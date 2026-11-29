@@ -8,6 +8,7 @@ cookTime: 0
 difficulty: medium
 tags: ["dessert", "chocolate", "mousse", "spicy"]
 images: ["spicy-white-cholate-mouse-enhanced-f3fee15f-9aa7-48dc-8c42-8cd371bee04c.jpg"]
+cookedOn: ["2026-01-16"]
 createdAt: "2026-01-20"
 ---
 

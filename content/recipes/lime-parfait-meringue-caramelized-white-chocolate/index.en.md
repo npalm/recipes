@@ -11,6 +11,7 @@ tags: ["dessert", "lime", "parfait", "meringue", "white chocolate"]
 images: 
   - lime-parfait-artistic.jpg
 headerImageRotation: true
+cookedOn: ["2026-02-07"]
 createdAt: "2026-02-08"
 ---
 
