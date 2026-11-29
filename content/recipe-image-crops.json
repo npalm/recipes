@@ -69,6 +69,33 @@
       "y": 50,
       "zoom": 1,
       "free": true
+    },
+    {
+      "slug": "watercress-veloute",
+      "filename": "watercress-veloute-enhanced-1d749657-d4f1-43ca-a396-006fde59b4f7.jpg",
+      "ratio": "0.93770646:1",
+      "x": 50,
+      "y": 42.77216137421692,
+      "zoom": 1,
+      "free": true
+    },
+    {
+      "slug": "buttermilk-panna-cotta-chocolate-figs",
+      "filename": "panna-cotta-enhanced-217e8bb4-c045-4f86-adea-fea8c7008d4e.jpg",
+      "ratio": "1.54776132:1",
+      "x": 50.1586888758133,
+      "y": 25.345765200905163,
+      "zoom": 1.0890067811950963,
+      "free": true
+    },
+    {
+      "slug": "buttermilk-panna-cotta-chocolate-figs",
+      "filename": "panna-cotta-enhanced-ded4b9d1-8852-4d0c-a9c9-48b899b2f9a7.jpg",
+      "ratio": "1.48814454:1",
+      "x": 67.1854284840151,
+      "y": 33.639832574089304,
+      "zoom": 1.1269948459733767,
+      "free": true
     }
   ]
 }
