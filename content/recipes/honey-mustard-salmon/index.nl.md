@@ -1,7 +1,7 @@
 ---
 title: "Honinggelakte zalm met gebakken radijsjes en limoen"
 slug: "honey-mustard-salmon"
-status: draft
+status: published
 servings: 2
 prepTime: 15
 cookTime: 25

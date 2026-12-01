@@ -1,7 +1,7 @@
 ---
 title: "Honey-glazed salmon with pan-roasted radishes and lime"
 slug: "honey-mustard-salmon"
-status: draft
+status: published
 servings: 2
 prepTime: 15
 cookTime: 25
