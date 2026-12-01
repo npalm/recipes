@@ -76,7 +76,7 @@ Slow-roasted salmon with a honey mustard glaze, served on creamy parsnip and pot
 ### Grilled zucchini
 
 #### Ingredients
-- 3 slices zucchini (approx. 5 mm thick) {scale}
+- 6–10 slices zucchini (approx. 5 mm thick) {scale}
 - 1 tsp olive oil {scale}
 - Pepper and salt
 

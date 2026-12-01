@@ -76,7 +76,7 @@ Langzaam gegaarde zalm met een honing-mosterdglazuur, geserveerd op romige pasti
 ### Gegrilde courgette
 
 #### Ingrediënten
-- 3 plakken courgette (ca. 5 mm dik) {scale}
+- 6–10 plakken courgette (ca. 5 mm dik) {scale}
 - 1 tl olijfolie {scale}
 - Peper en zout
 
