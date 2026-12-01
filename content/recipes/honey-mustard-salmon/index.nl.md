@@ -60,13 +60,13 @@ Langzaam gegaarde zalm met een honing-mosterdglazuur, geserveerd op romige pasti
 - 1 tl olijfolie {scale}
 - 5 g roomboter {scale}
 - 1/2 teentje knoflook, fijngehakt {scale}
-- 1 el verse bladpeterselie, fijngehakt {scale}
+- 1–2 el verse platte peterselie, fijngehakt {scale}
 - 1 tl extra vierge olijfolie {scale}
 - 1 tl limoensap {scale}
 - Peper en zout
 
 #### Bereiding
-1. Meng de bladpeterselie, extra vierge olijfolie, het limoensap en de knoflook tot een dressing. Breng op smaak met peper en zout.
+1. Meng de platte peterselie, extra vierge olijfolie, het limoensap en de knoflook tot een dressing. Breng op smaak met peper en zout.
 2. Was de radijsjes, dep droog en halveer ze.
 3. Verhit de olijfolie in een koekenpan op middelhoog vuur. Bak de radijsjes 4 minuten op de snijkant zonder ze te verplaatsen.
 4. Draai de radijsjes om en bak nog 4–5 minuten tot ze goudbruin en beetgaar zijn.

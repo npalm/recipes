@@ -60,7 +60,7 @@ Slow-roasted salmon with a honey mustard glaze, served on creamy parsnip and pot
 - 1 tsp olive oil {scale}
 - 5 g butter {scale}
 - 1/2 clove garlic, finely chopped {scale}
-- 1 tbsp fresh flat-leaf parsley, finely chopped {scale}
+- 1–2 tbsp fresh flat-leaf parsley, finely chopped {scale}
 - 1 tsp extra virgin olive oil {scale}
 - 1 tsp lime juice {scale}
 - Pepper and salt
