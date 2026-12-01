@@ -8,8 +8,7 @@ cookTime: 25
 totalTime: 40
 difficulty: easy
 tags: ["zalm", "pastinaak", "radijs", "hoofdgerecht"]
-images:
-  - honey-mustard-salmon.jpg
+images: ["honey-mustard-salmon-enhanced-f570dd83-d764-4070-98e1-555d6202170b.jpg"]
 cookedOn: ["2026-12-01"]
 createdAt: "2026-12-01"
 ---
