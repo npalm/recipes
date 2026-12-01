@@ -44,7 +44,6 @@ Slow-roasted salmon with a honey mustard glaze, served on creamy parsnip and pot
 - 10 g butter {scale}
 - 25 ml milk {scale}
 - 1/2 tsp jarred horseradish {scale}
-- Nutmeg to taste
 - Pepper and salt
 
 #### Instructions
@@ -52,7 +51,7 @@ Slow-roasted salmon with a honey mustard glaze, served on creamy parsnip and pot
 2. Boil together in lightly salted water for 15–20 minutes until tender.
 3. Drain and allow to steam dry for 1 minute.
 4. Add the butter and mash until smooth. Gradually add the warm milk until the purée is creamy.
-5. Off the heat, stir in the horseradish and season with nutmeg, pepper and salt.
+5. Off the heat, stir in the horseradish and season with pepper and salt.
 
 ### Pan-roasted radishes with parsley and lime dressing
 

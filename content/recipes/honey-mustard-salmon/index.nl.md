@@ -44,7 +44,6 @@ Langzaam gegaarde zalm met een honing-mosterdglazuur, geserveerd op romige pasti
 - 10 g roomboter {scale}
 - 25 ml melk {scale}
 - 1/2 tl mierikswortel uit een potje {scale}
-- Nootmuskaat naar smaak
 - Peper en zout
 
 #### Bereiding
@@ -52,7 +51,7 @@ Langzaam gegaarde zalm met een honing-mosterdglazuur, geserveerd op romige pasti
 2. Kook samen in lichtgezouten water in 15–20 minuten gaar.
 3. Giet af en laat 1 minuut uitdampen.
 4. Voeg de roomboter toe en stamp fijn. Voeg beetje bij beetje de warme melk toe tot een romige puree ontstaat.
-5. Meng de mierikswortel van het vuur af door de puree en breng op smaak met nootmuskaat, peper en zout.
+5. Meng de mierikswortel van het vuur af door de puree en breng op smaak met peper en zout.
 
 ### Gebakken radijs met peterselie-limoendressing
 
