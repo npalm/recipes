@@ -52,3 +52,7 @@ tools/cli/node_modules/
 
 # APM dependencies
 apm_modules/
+
+# Production recipe images and their build-time metadata
+/public/content/recipes/
+/content/recipe-image-manifest.generated.json

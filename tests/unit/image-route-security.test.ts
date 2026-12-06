@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mkdtemp, mkdir, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { GET } from '@/app/content/recipes/[slug]/images/[image]/route';
+import { GET } from '@/app/api/dev-recipe-images/[slug]/[image]/route.dev';
 
 describe('public recipe image access', () => {
   let root: string;

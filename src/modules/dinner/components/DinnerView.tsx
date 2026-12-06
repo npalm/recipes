@@ -30,10 +30,11 @@ function getImageSrc(image: string, slug: string): string {
 interface DinnerViewProps {
   title: string;
   recipes: Recipe[];
+  imageUrls?: Record<string, string>;
   locale: string;
 }
 
-export function DinnerView({ title, recipes, locale }: DinnerViewProps) {
+export function DinnerView({ title, recipes, imageUrls, locale }: DinnerViewProps) {
   const t = useTranslations();
   const difficultyConfig = getDifficultyConfig(t);
   
@@ -111,7 +112,7 @@ export function DinnerView({ title, recipes, locale }: DinnerViewProps) {
                           {recipe.images.length > 0 ? (
                             <div className="relative aspect-[16/9] md:aspect-auto md:h-full w-full overflow-hidden bg-muted md:rounded-l-xl">
                               <Image
-                                src={getImageSrc(recipe.images[0], recipe.slug)}
+                                src={imageUrls?.[recipe.slug] ?? getImageSrc(recipe.images[0], recipe.slug)}
                                 alt={recipe.title}
                                 fill
                                 className="object-cover transition-all duration-500 group-hover:scale-105"

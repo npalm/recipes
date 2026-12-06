@@ -116,6 +116,7 @@ export interface RecipeCard {
   tags: string[];
   images: string[];
   imageCrop?: import('@/lib/card-image-crops').CardImageCrop;
+  imageUrl?: string;
   imageDimensions?: { width: number; height: number };
   status: RecipeStatus;
   createdAt: string;

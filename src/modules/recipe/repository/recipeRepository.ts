@@ -10,6 +10,7 @@ import { Recipe, RecipeCard } from '@/modules/recipe/domain';
 import { parseRecipe, RecipeParseError } from '@/lib/markdown/parser';
 import { resolveComponentReferences } from '@/modules/recipe/services/componentResolver';
 import { getCardImageCrops } from '@/lib/card-image-crops';
+import { getVersionedRecipeImageUrl } from '@/lib/server-image-utils';
 import { getRecipeImageDimensions } from '@/lib/recipe-image-metadata';
 
 /**
@@ -159,6 +160,9 @@ export async function getAllRecipeCards(
   return Promise.all(recipes.map(async recipe => ({
     ...recipeToCard(recipe),
     imageCrop: crops.find(crop => crop.slug === recipe.slug && crop.filename === recipe.images[0]),
+    imageUrl: process.env.NODE_ENV === 'production' && recipe.images[0]
+      ? getVersionedRecipeImageUrl(recipe.slug, recipe.images[0])
+      : undefined,
     imageDimensions: await getRecipeImageDimensions(recipe.slug, recipe.images[0], config.contentDir),
   })));
 }

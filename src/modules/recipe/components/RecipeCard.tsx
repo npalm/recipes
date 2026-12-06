@@ -66,6 +66,7 @@ export function RecipeCard({ recipe }: RecipeCardProps) {
             slug={recipe.slug}
             title={recipe.title}
             dimensions={recipe.imageDimensions}
+            imageUrl={recipe.imageUrl}
             crop={recipe.imageCrop}
           />
           {/* Draft indicator */}

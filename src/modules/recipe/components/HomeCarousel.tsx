@@ -29,7 +29,7 @@ export function HomeCarousel({ slides, locale, initialIndex = 0 }: { slides: Hom
       }}
     >
       <div className="relative isolate flex min-h-[480px] flex-col justify-end sm:min-h-[500px] lg:min-h-[520px]">
-        <Image key={slide.filename + slide.slug} src={`/content/recipes/${slide.slug}/images/${slide.filename}`}
+        <Image key={slide.filename + slide.slug} src={slide.imageUrl ?? `/content/recipes/${slide.slug}/images/${slide.filename}`}
           alt={slide.title} fill
           className={slide.desktopPosition
             ? `${slide.portrait ? 'object-contain object-top' : 'object-cover object-center'} md:object-cover md:[object-position:var(--hero-position)] md:[transform:scale(var(--hero-zoom))] md:[transform-origin:var(--hero-position)]`

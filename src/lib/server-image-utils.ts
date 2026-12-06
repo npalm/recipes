@@ -6,6 +6,7 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import { getBuiltRecipeImage } from './recipe-image-manifest';
 
 /**
  * Cache for file hashes to avoid re-computing
@@ -45,8 +46,11 @@ export function getImageHash(imagePath: string): string {
  * @returns Versioned URL path with query parameter
  */
 export function getVersionedRecipeImageUrl(recipeSlug: string, imageName: string): string {
+  if (/^https?:\/\//.test(imageName)) return imageName;
   const imagePath = `content/recipes/${recipeSlug}/images/${imageName}`;
-  const hash = getImageHash(imagePath);
+  const hash = process.env.NODE_ENV === 'production'
+    ? getBuiltRecipeImage(recipeSlug, imageName)?.version
+    : getImageHash(imagePath);
   const url = `/content/recipes/${recipeSlug}/images/${imageName}`;
   return hash ? `${url}?v=${hash}` : url;
 }

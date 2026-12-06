@@ -34,7 +34,7 @@ export async function generateMetadata({
   
   // Construct absolute image URL with cache busting for Open Graph
   const imageUrl = recipe.images.length > 0
-    ? `${baseUrl}${getVersionedRecipeImageUrl(slug, recipe.images[0])}`
+    ? new URL(getVersionedRecipeImageUrl(slug, recipe.images[0]), baseUrl).href
     : undefined;
 
   // Create rich description with recipe metadata
@@ -92,9 +92,13 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
   const imageCrop = (await getRecipeImageCrops(path.join(process.cwd(), 'content', 'recipes'))).find(crop => crop.slug === slug && crop.filename === recipe.images[0]);
 
+  const imageUrls = process.env.NODE_ENV === 'production'
+    ? Object.fromEntries(recipe.images.map(image => [image, getVersionedRecipeImageUrl(slug, image)]))
+    : undefined;
+
   return (
     <Layout>
-      <RecipeDetail recipe={recipe} locale={locale} imageCrop={imageCrop} />
+      <RecipeDetail recipe={recipe} locale={locale} imageCrop={imageCrop} imageUrls={imageUrls} />
     </Layout>
   );
 }
