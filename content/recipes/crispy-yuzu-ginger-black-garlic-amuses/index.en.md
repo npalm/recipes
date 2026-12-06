@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-05"
 ---
 
-De Eerste Impuls is the amuse-bouche from the Vuur & Contrast menu. Serve two puffed rice paper crackers per person: a bright bite with cucumber, ginger, yuzu and green chile, followed by a savory bite with black garlic cream and toasted black sesame.
+Two puffed rice paper crackers make a crisp amuse-bouche. One is bright and gently spicy with cucumber, ginger, yuzu and green chilli. The other has a savoury topping of black garlic cream and toasted black sesame.
 
 ## Components
 

@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-06"
 ---
 
-Kort geschroeide tonijn met een robijnrode kern, zijdezachte avocadocrème, yuzuponzu met zwarte knoflook, gemberolie en ingelegde radijs. Dit gerecht is de tweede gang van het menu Vuur & Contrast, onder de naam Onder de Huid.
+Kort geschroeide tonijn met een robijnrode kern, zijdezachte avocadocrème, yuzuponzu met zwarte knoflook, gemberolie en ingelegde radijs.
 
 ## Onderdelen
 

@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-06"
 ---
 
-Course 3 of Vuur & Contrast. Pan-seared scallops with clear kombu dashi, toasted ginger, crispy ginger, samphire and roasted cauliflower purée with white miso.
+Pan-seared scallops in a clear kombu dashi with toasted ginger. Samphire adds a briny bite and crisp ginger brings a little heat. A roasted cauliflower and white miso purée adds creaminess.
 
 ## Components
 

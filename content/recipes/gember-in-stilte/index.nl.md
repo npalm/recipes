@@ -17,7 +17,7 @@ createdAt: "2026-12-06"
 cookedOn: ["2026-12-05"]
 ---
 
-Het nagerecht uit Vuur & Contrast combineert zachte karnemelk-gemberpanna cotta met witte-chocolade-gemberparfait, glanzende yuzu-druppels, pure-chocoladecrémeux en een flinterdunne zwarte-sesamkletskop.
+Gember geeft zowel de frisse karnemelkpanna cotta als de witte-chocoladeparfait een lichte pit. De yuzudruppels zorgen voor een friszuur accent naast de romige pure-chocoladecrémeux. Een flinterdunne zwarte-sesamkletskop geeft het dessert een krokante beet.
 
 ## Onderdelen
 
