@@ -38,7 +38,13 @@ export default async function DinnerPage({
     notFound();
   }
 
-  return <DinnerView title={dinnerData.title} recipes={validRecipes} locale={locale} />;
+  const imageUrls = process.env.NODE_ENV === 'production'
+    ? Object.fromEntries(validRecipes.flatMap(recipe => recipe.images[0]
+      ? [[recipe.slug, getVersionedRecipeImageUrl(recipe.slug, recipe.images[0])]]
+      : []))
+    : undefined;
+
+  return <DinnerView imageUrls={imageUrls} title={dinnerData.title} recipes={validRecipes} locale={locale} />;
 }
 
 /**
@@ -84,7 +90,7 @@ export async function generateMetadata({
   const firstRecipeWithImage = validRecipes.find(r => r.images && r.images.length > 0);
   const ogImage = firstRecipeWithImage
     ? {
-        url: `${baseUrl}${getVersionedRecipeImageUrl(firstRecipeWithImage.slug, firstRecipeWithImage.images[0])}`,
+        url: new URL(getVersionedRecipeImageUrl(firstRecipeWithImage.slug, firstRecipeWithImage.images[0]), baseUrl).href,
         alt: dinnerData.title,
       }
     : undefined;

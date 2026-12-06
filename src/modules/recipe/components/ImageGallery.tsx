@@ -9,6 +9,7 @@ import { config } from '@/lib/config';
 
 interface ImageGalleryProps {
   images: string[];
+  imageUrls?: Record<string, string>;
   slug: string;
   title: string;
   autoRotate?: boolean;
@@ -36,7 +37,7 @@ export function ImageGallery(props: ImageGalleryProps) {
   return <RecipeGallery key={JSON.stringify([props.slug, props.images])} {...props} />;
 }
 
-function RecipeGallery({ images, slug, title, autoRotate = false, crop }: ImageGalleryProps) {
+function RecipeGallery({ images, imageUrls, slug, title, autoRotate = false, crop }: ImageGalleryProps) {
   const t = useTranslations('recipe');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [paused, setPaused] = useState(!autoRotate);
@@ -93,7 +94,7 @@ function RecipeGallery({ images, slug, title, autoRotate = false, crop }: ImageG
         className={currentCrop ? 'relative overflow-hidden bg-muted/50' : 'relative aspect-[4/3] bg-muted/50 sm:aspect-[16/10] lg:aspect-video'}
         style={currentCrop ? { aspectRatio: currentCrop.ratio.replace(':', ' / ') } : undefined}
       >
-        <Image src={getImageSrc(currentImage, slug)} alt={imageLabel} fill className={currentCrop ? 'object-cover' : 'object-contain'} style={currentCrop ? { objectPosition: `${currentCrop.x}% ${currentCrop.y}%`, transform: `scale(${currentCrop.zoom ?? 1})`, transformOrigin: `${currentCrop.x}% ${currentCrop.y}%` } : undefined} sizes="(max-width: 1024px) 100vw, 1024px" preload={currentIndex === 0} unoptimized={isExternalUrl(currentImage)} />
+        <Image src={imageUrls?.[currentImage] ?? getImageSrc(currentImage, slug)} alt={imageLabel} fill className={currentCrop ? 'object-cover' : 'object-contain'} style={currentCrop ? { objectPosition: `${currentCrop.x}% ${currentCrop.y}%`, transform: `scale(${currentCrop.zoom ?? 1})`, transformOrigin: `${currentCrop.x}% ${currentCrop.y}%` } : undefined} sizes="(max-width: 1024px) 100vw, 1024px" preload={currentIndex === 0} unoptimized={isExternalUrl(currentImage)} />
         <LocalImageEditorLink slug={slug} image={currentImage} view="hero" className="right-3 top-3" />
         <button ref={trigger} type="button" aria-label={t('viewFullImage')} onClick={() => { dialog.current?.showModal(); setExpanded(true); }} className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-black/55 text-white backdrop-blur-sm transition-colors hover:bg-black/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><Maximize2 className="h-4 w-4" /></button>
       </div>
@@ -109,7 +110,7 @@ function RecipeGallery({ images, slug, title, autoRotate = false, crop }: ImageG
             </div>
           </div>
           <div ref={thumbnails} className="flex gap-2 overflow-x-auto py-1" aria-label={t('photosCount', { count: images.length })}>
-            {images.map((image, index) => <button key={`${image}-${index}`} type="button" aria-label={t('viewImage', { number: index + 1 })} aria-current={index === currentIndex ? 'true' : undefined} onClick={() => select(index)} className={`relative h-16 w-20 shrink-0 overflow-hidden rounded-lg border-2 bg-muted/50 p-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:h-20 sm:w-24 ${index === currentIndex ? 'border-primary' : 'border-transparent hover:border-border'}`}><Image src={getImageSrc(image, slug)} alt="" fill className="object-contain p-1" sizes="96px" unoptimized={isExternalUrl(image)} /></button>)}
+            {images.map((image, index) => <button key={`${image}-${index}`} type="button" aria-label={t('viewImage', { number: index + 1 })} aria-current={index === currentIndex ? 'true' : undefined} onClick={() => select(index)} className={`relative h-16 w-20 shrink-0 overflow-hidden rounded-lg border-2 bg-muted/50 p-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:h-20 sm:w-24 ${index === currentIndex ? 'border-primary' : 'border-transparent hover:border-border'}`}><Image src={imageUrls?.[image] ?? getImageSrc(image, slug)} alt="" fill className="object-contain p-1" sizes="96px" unoptimized={isExternalUrl(image)} /></button>)}
           </div>
         </div>
       )}
@@ -117,7 +118,7 @@ function RecipeGallery({ images, slug, title, autoRotate = false, crop }: ImageG
       <dialog ref={dialog} aria-label={t('viewFullImage')} onClose={() => { setExpanded(false); trigger.current?.focus(); }} onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }} className="fixed inset-0 m-auto h-[95dvh] max-h-[95dvh] w-[96vw] max-w-[1600px] overflow-hidden rounded-2xl border border-border bg-card p-0 text-foreground shadow-xl backdrop:bg-black/80">
         {expanded && <div className="flex h-full flex-col">
           <div className="flex shrink-0 items-center justify-between gap-4 border-b border-border px-5 py-3"><p className="min-w-0 truncate text-sm">{title}</p><button type="button" autoFocus className={arrowClass} aria-label={t('closeImage')} onClick={() => dialog.current?.close()}><X className="h-4 w-4" /></button></div>
-          <div className="relative min-h-0 flex-1 bg-muted/50"><Image src={getImageSrc(currentImage, slug)} alt={imageLabel} fill className="object-contain p-3" sizes="96vw" unoptimized={isExternalUrl(currentImage)} /></div>
+          <div className="relative min-h-0 flex-1 bg-muted/50"><Image src={imageUrls?.[currentImage] ?? getImageSrc(currentImage, slug)} alt={imageLabel} fill className="object-contain p-3" sizes="96vw" unoptimized={isExternalUrl(currentImage)} /></div>
           {images.length > 1 && <div className="flex shrink-0 items-center justify-center gap-5 border-t border-border p-3"><button type="button" className={arrowClass} aria-label={t('previousImage')} onClick={() => select(currentIndex - 1)}><ChevronLeft className="h-4 w-4" /></button><span className="text-xs tabular-nums" aria-live="polite">{currentIndex + 1} / {images.length}</span><button type="button" className={arrowClass} aria-label={t('nextImage')} onClick={() => select(currentIndex + 1)}><ChevronRight className="h-4 w-4" /></button></div>}
         </div>}
       </dialog>
@@ -126,8 +127,8 @@ function RecipeGallery({ images, slug, title, autoRotate = false, crop }: ImageG
 }
 
 /** Keep the complete photo by default; apply an optional crop only to cards. */
-export function RecipeThumbnail({ images, slug, title, dimensions, crop }: { images: string[]; slug: string; title: string; dimensions?: { width: number; height: number }; crop?: import('@/lib/card-image-crops').CardImageCrop }) {
+export function RecipeThumbnail({ images, imageUrl, slug, title, dimensions, crop }: { images: string[]; imageUrl?: string; slug: string; title: string; dimensions?: { width: number; height: number }; crop?: import('@/lib/card-image-crops').CardImageCrop }) {
   return <div className="relative w-full overflow-hidden bg-muted/50" style={crop ? { aspectRatio: crop.ratio.replace(':', ' / ') } : undefined}>
-    {images.length ? <Image src={getImageSrc(images[0], slug)} alt={title} width={crop ? undefined : dimensions?.width ?? 1200} height={crop ? undefined : dimensions?.height ?? 900} fill={Boolean(crop)} className={crop ? 'object-cover' : 'block h-auto w-full'} style={crop ? { objectPosition: `${crop.x}% ${crop.y}%`, transform: `scale(${crop.zoom ?? 1})`, transformOrigin: `${crop.x}% ${crop.y}%` } : undefined} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 420px" unoptimized={isExternalUrl(images[0])} /> : <div className="flex aspect-[4/3] items-center justify-center"><ImageIcon className="h-8 w-8 text-muted-foreground/40" aria-hidden="true" /></div>}
+    {images.length ? <Image src={imageUrl ?? getImageSrc(images[0], slug)} alt={title} width={crop ? undefined : dimensions?.width ?? 1200} height={crop ? undefined : dimensions?.height ?? 900} fill={Boolean(crop)} className={crop ? 'object-cover' : 'block h-auto w-full'} style={crop ? { objectPosition: `${crop.x}% ${crop.y}%`, transform: `scale(${crop.zoom ?? 1})`, transformOrigin: `${crop.x}% ${crop.y}%` } : undefined} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 420px" unoptimized={isExternalUrl(images[0])} /> : <div className="flex aspect-[4/3] items-center justify-center"><ImageIcon className="h-8 w-8 text-muted-foreground/40" aria-hidden="true" /></div>}
   </div>;
 }

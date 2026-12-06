@@ -31,13 +31,14 @@ import { CookingMode } from './CookingMode';
 interface RecipeDetailProps {
   recipe: Recipe;
   locale: string;
+  imageUrls?: Record<string, string>;
   imageCrop?: import('@/lib/card-image-crops').CardImageCrop;
 }
 
 /**
  * Full recipe detail view
  */
-export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
+export function RecipeDetail({ recipe, locale, imageUrls, imageCrop }: RecipeDetailProps) {
   const t = useTranslations();
   const format = useFormatter();
   const difficulty = getDifficultyConfig(t)[recipe.difficulty];
@@ -108,6 +109,7 @@ export function RecipeDetail({ recipe, locale, imageCrop }: RecipeDetailProps) {
       <div className="mb-8 overflow-hidden rounded-2xl border border-border/60 bg-card shadow-sm">
         <ImageGallery
           images={recipe.images}
+          imageUrls={imageUrls}
           slug={recipe.slug}
           title={recipe.title}
           autoRotate={recipe.headerImageRotation}
