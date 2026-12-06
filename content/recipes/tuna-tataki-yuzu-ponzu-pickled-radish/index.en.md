@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-06"
 ---
 
-Quickly seared tuna with a ruby-red centre, silky avocado cream, black garlic yuzu ponzu, ginger oil and pickled radish. This dish was the second course on the Vuur & Contrast menu, where it was called Onder de Huid.
+Quickly seared tuna with a ruby-red centre, silky avocado cream, black garlic yuzu ponzu, ginger oil and pickled radish.
 
 ## Components
 

@@ -17,7 +17,7 @@ createdAt: "2026-12-06"
 cookedOn: ["2026-12-05"]
 ---
 
-The dessert from Vuur & Contrast pairs delicate buttermilk and ginger panna cotta with white chocolate and ginger parfait, glossy yuzu drops, dark chocolate crémeux and a paper-thin black sesame lace cookie.
+Ginger gives the tangy buttermilk panna cotta and white chocolate parfait a gentle warmth. Tart yuzu drops brighten the rich dark chocolate crémeux, and a paper-thin black sesame lace cookie adds crunch.
 
 ## Components
 

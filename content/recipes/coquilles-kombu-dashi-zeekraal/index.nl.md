@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-06"
 ---
 
-Gang 3 uit Vuur & Contrast. Gebakken coquilles met heldere kombu-dashi, geroosterde en krokante gember, zeekraal en geroosterde bloemkoolcrème met witte miso.
+Gebakken coquilles in heldere kombu-dashi met geroosterde gember. Zeekraal geeft een zilte beet en krokante gember zorgt voor wat pit. De crème van geroosterde bloemkool en witte miso maakt het gerecht romig.
 
 ## Onderdelen
 

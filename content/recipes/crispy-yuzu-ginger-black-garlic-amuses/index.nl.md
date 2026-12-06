@@ -14,7 +14,7 @@ cookedOn: ["2026-12-05"]
 createdAt: "2026-12-05"
 ---
 
-De Eerste Impuls is de amuse uit het menu Vuur & Contrast. Serveer per persoon twee gepofte rijstpapiercrackers: eerst één met komkommer, gember, yuzu en groene chili, dan één met zwarte-knoflookcrème en geroosterde zwarte sesam.
+Twee gepofte rijstpapiercrackers vormen samen een krokante amuse. De ene is fris en licht pittig met komkommer, gember, yuzu en groene chili. De andere krijgt een hartige topping van zwarte-knoflookcrème en geroosterde zwarte sesam.
 
 ## Onderdelen
 
