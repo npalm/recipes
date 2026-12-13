@@ -13,7 +13,7 @@ cookedOn: ["2026-12-13"]
 createdAt: "2026-12-13"
 ---
 
-Soft steamed buns filled with salmon tartare, black garlic, ginger and coriander. This recipe makes two sliders.
+Soft bao buns filled with briefly seared salmon tartare. Soy sauce, black garlic and fresh ginger give these Asian-inspired sliders a savoury flavour. This recipe makes two sliders.
 
 ## Components
 
