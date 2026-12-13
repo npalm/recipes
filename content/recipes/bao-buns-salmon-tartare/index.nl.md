@@ -13,7 +13,7 @@ cookedOn: ["2026-12-13"]
 createdAt: "2026-12-13"
 ---
 
-Zachte bao buns met zalmtartaar, zwarte knoflook, gember en koriander. Dit recept maakt twee miniburgers.
+Zachte bao buns met kort gebakken zalmtartaar. Sojasaus, zwarte knoflook en verse gember geven deze Aziatisch geïnspireerde miniburgers een hartige smaak. Dit recept maakt twee miniburgers.
 
 ## Onderdelen
 
