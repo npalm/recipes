@@ -13,11 +13,11 @@ cookedOn: ["2026-12-13"]
 createdAt: "2026-12-13"
 ---
 
-Zachte gestoomde broodjes met zalmtartaar, zwarte knoflook, gember en koriander. Dit recept maakt twee miniburgers.
+Zachte bao buns met zalmtartaar, zwarte knoflook, gember en koriander. Dit recept maakt twee miniburgers.
 
 ## Onderdelen
 
-### Gestoomde broodjes
+### Bao buns
 
 #### Ingrediënten
 
@@ -39,7 +39,7 @@ Zachte gestoomde broodjes met zalmtartaar, zwarte knoflook, gember en koriander.
 3. Dek de kom af en laat het deeg ongeveer 60 minuten rijzen, tot het duidelijk voller is.
 4. Verdeel het deeg in {{4}} gelijke bolletjes van ongeveer 36 g. Laat de bolletjes afgedekt nog 30 minuten rijzen.
 5. Druk de bolletjes plat tot ronde schijfjes. Bestrijk één kant van de helft van de schijfjes dun met olie. Leg de schijfjes per twee op elkaar, met de olie tussen de lagen. Zet elk stapeltje op een stukje bakpapier.
-6. Stoom de broodjes in een afgedekt stoommandje boven zacht kokend water. Controleer ze na 10 minuten en stoom dikkere broodjes zo nodig nog 2–4 minuten. Haal de helften los en laat ze kort uitdampen.
+6. Stoom de bao buns in een afgedekt stoommandje boven zacht kokend water. Controleer ze na 10 minuten en stoom dikkere buns zo nodig nog 2–4 minuten. Haal de helften los en laat ze kort uitdampen.
 
 ### Zalmtartaar
 
@@ -58,10 +58,10 @@ Zachte gestoomde broodjes met zalmtartaar, zwarte knoflook, gember en koriander.
 1. Snijd de koude zalm in kleine blokjes.
 2. Prak de zwarte knoflook met de sojasaus, gember en rijstazijn. Schep dit met de koriander en zwarte peper door de zalm.
 3. Bak de tartaar kort in een koekenpan.
-4. Verdeel de tartaar over {{2}} porties en druk elke portie in een kookring aan tot een ronde burger. Leg de burgers tussen de gestoomde broodhelften.
+4. Verdeel de tartaar over {{2}} porties en druk elke portie in een kookring aan tot een ronde burger. Leg de burgers tussen de bao bun-helften.
 
 ## Notities
 
 - Met een dubbele hoeveelheid deeg maak je ongeveer 4 à 5 miniburgers.
-- Laat overgebleven broodjes volledig afkoelen en vries ze ongevuld en luchtdicht in, met bakpapier ertussen. Gebruik ze voor de beste kwaliteit binnen ongeveer twee maanden.
-- Stoom de broodjes rechtstreeks uit de vriezer ongeveer 3 minuten, of langer als de kern nog koud is.
+- Laat overgebleven bao buns volledig afkoelen en vries ze ongevuld en luchtdicht in, met bakpapier ertussen. Gebruik ze voor de beste kwaliteit binnen ongeveer twee maanden.
+- Stoom de bao buns rechtstreeks uit de vriezer ongeveer 3 minuten, of langer als de kern nog koud is.
