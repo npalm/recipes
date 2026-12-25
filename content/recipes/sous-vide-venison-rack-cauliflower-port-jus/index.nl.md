@@ -128,32 +128,6 @@ Een verfijnd hoofdgerecht voor twee: rosé gegaard hertenrack met tijm en rozema
 
 ## Notities
 
-### Planning voor een hoofdgerecht om 19.30 uur
-
-Verschuif deze tijden naar jouw eigen planning.
-
-| Tijd | Actie |
-|---|---|
-| 16.30 | Hertenrack kruiden en vacumeren; tot het garen gekoeld bewaren |
-| 17.00 | Sous-vide-bad op 54,5 °C; rack rechtstreeks uit de koelkast erin |
-| 17.15 | Port-wildjus bereiden en zeven |
-| 17.40 | Bloemkoolcrème maken en koel bewaren |
-| 18.00 | Aardappel en ui raspen, rösti's vormen |
-| 18.15 | Rösti's in de oven |
-| 18.50 | Rösti's eruit, laten afkoelen |
-| 19.00 | Twee uur sous vide verstreken; rack tot de afwerking in het bad laten |
-| 19.10 | Bloemkoolcrème en jus rustig verwarmen |
-| 19.17 | Rösti's opnieuw krokant maken in de oven |
-| 19.20 | Hert uit de zak halen en goed droogdeppen |
-| 19.23 | Hert kort en heet afbakken |
-| 19.26 | Hert laten rusten en jus afmonteren met boter |
-| 19.28 | Hert snijden en borden opmaken |
-| 19.30 | Serveren |
-
-Als je eerst coquilles serveert, kun je het hert nog even in het sous-vide-bad laten tijdens het voorgerecht. Laat het bij voorkeur niet onnodig veel langer dan de geplande twee uur doorgaren.
-
-### Belangrijkste tips
-
 - Het hert: 54,5 °C gedurende 2 uur bij ongeveer 3 cm dikte geeft rosé vlees. Gebruik geen olie in de vacuümzak, dep bijzonder goed droog en bak zeer kort en heet.
 - De bloemkoolcrème: begin zonder melk of room. Boter geeft een zachte, ronde smaak; houd de crème stevig genoeg om mooi op het bord te blijven liggen.
 - De portjus: rode wijn is niet nodig. Port en wildfond vormen de basis; jeneverbes, tijm en rozemarijn versterken de wildsmaak. Voeg soja en balsamico voorzichtig toe en monteer pas vlak voor het serveren met koude boter.
