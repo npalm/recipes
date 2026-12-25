@@ -128,32 +128,6 @@ A refined main course for two: rosy venison rack with thyme and rosemary, silky 
 
 ## Notes
 
-### Dinner schedule for a 19:30 main course
-
-Adjust the times to suit your own schedule.
-
-| Time | Task |
-|---|---|
-| 16:30 | Season and vacuum-seal the rack; refrigerate until cooking |
-| 17:00 | Water bath at 54.5 °C; add the rack straight from the refrigerator |
-| 17:15 | Prepare and strain the port and game jus |
-| 17:40 | Make the cauliflower purée and refrigerate |
-| 18:00 | Grate potato and onion; shape the rösti |
-| 18:15 | Put the rösti in the oven |
-| 18:50 | Remove the rösti and allow to cool |
-| 19:00 | Two hours of sous vide cooking completed; leave the rack in the bath until finishing |
-| 19:10 | Gently reheat cauliflower purée and jus |
-| 19:17 | Reheat the rösti in the oven until crisp |
-| 19:20 | Remove venison from the bag and pat meat very dry |
-| 19:23 | Briefly sear the venison over high heat |
-| 19:26 | Rest the venison and finish the jus with butter |
-| 19:28 | Slice venison and plate up |
-| 19:30 | Serve |
-
-If serving scallops first, you can leave the venison in the water bath briefly during the starter. Avoid extending the planned two-hour cooking time unnecessarily.
-
-### Key tips
-
 - Venison: 54.5 °C for 2 hours at about 3 cm thickness gives a rosy result. Use no oil in the vacuum bag, pat exceptionally dry and sear very briefly over high heat.
 - Cauliflower purée: start without milk or cream. Butter gives a soft, rounded flavour; keep the purée firm enough to hold its shape on the plate.
 - Port jus: no red wine is needed. Port and game stock form the base; juniper, thyme and rosemary complement the game. Add soy sauce and balsamic sparingly and whisk in cold butter just before serving.
