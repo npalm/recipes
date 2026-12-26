@@ -8,7 +8,7 @@ cookTime: 155
 totalTime: 180
 difficulty: hard
 tags: ["venison", "sous vide", "shiitake", "black garlic"]
-images: []
+images: ["hertenrack-zoetzure-shiitake.jpg"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
