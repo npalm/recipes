@@ -66,16 +66,16 @@ Golden seared scallops with sweet-and-sour shiitake, wasabi mayonnaise and toast
 2. Heat the oil in a frying pan over high heat.
 3. Sear the scallops undisturbed for about 1–1.5 minutes until a golden crust forms.
 4. Turn the scallops, add the butter and baste. Cook the second side for about 1–1.5 minutes, adjusting for thickness, until the centre reaches 63 °C.
-5. Remove the scallops from the pan. Halve one so each serving gets two whole scallops and one half.
+5. Remove the scallops from the pan and slice each one in half horizontally.
 
 ### Plating
 
 #### Instructions
 
-1. Arrange the scallops and drained shiitake in the centre of two wide-rimmed bowls.
-2. Pipe small dots of wasabi mayonnaise between the scallops and mushroom caps.
-3. Sprinkle sparingly with toasted black sesame and finish with cilantro and strips of chilli.
-4. Lean a crisp piece of nori against the inside rim of each bowl and serve immediately.
+1. Arrange the scallop halves in overlapping rows in two wide-rimmed bowls.
+2. Stand a crisp rectangle of nori behind the scallops in each bowl and arrange the drained shiitake in front.
+3. Pipe the wasabi mayonnaise in a wavy line over the shiitake.
+4. Garnish with cilantro, fine strips of red chilli and toasted black sesame seeds. Serve immediately.
 
 ## Notes
 

@@ -66,17 +66,16 @@ Gebakken coquilles met een goudbruin korstje, zoetzure shiitake met gember en so
 2. Verhit de neutrale olie in een koekenpan op hoog vuur.
 3. Leg de coquilles in de hete pan en laat ze circa 1–1½ minuut ongestoord bakken, tot er een goudbruin korstje ontstaat.
 4. Draai ze om, voeg de roomboter toe en bedruip ze. Bak ook de tweede zijde circa 1–1½ minuut en pas de tijd aan de dikte aan. Gaar de coquilles tot een kerntemperatuur van 63 °C.
-5. Neem de coquilles uit de pan. Halveer één coquille zodat beide porties uit twee hele coquilles en één halve bestaan.
+5. Neem de coquilles uit de pan en snijd ze horizontaal doormidden.
 
 ### Bordopmaak
 
 #### Bereiding
 
-1. Gebruik twee diepe borden met een ruime rand. Verdeel de coquilles en de zoetzure shiitake losjes over het midden van ieder bord.
-2. Spuit kleine dotjes wasabimayonaise tussen de coquilles en hoedjes.
-3. Strooi het geroosterde zwarte sesamzaad er spaarzaam overheen.
-4. Werk af met enkele korianderblaadjes en ragfijne sliertjes rode peper.
-5. Steek vlak voor het serveren een krokant stukje nori schuin langs de binnenrand van ieder diep bord. Serveer direct.
+1. Schik de halve coquilles dakpansgewijs in twee diepe borden met een ruime rand.
+2. Zet achter de coquilles op elk bord een krokant rechthoekje nori en verdeel de uitgelekte shiitake ervoor.
+3. Spuit de wasabimayonaise in een golvende lijn over de shiitake.
+4. Garneer met koriander, ragfijne sliertjes rode peper en geroosterd zwart sesamzaad. Serveer direct.
 
 ## Notities
 
