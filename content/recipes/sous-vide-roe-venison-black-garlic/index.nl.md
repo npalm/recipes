@@ -8,7 +8,7 @@ cookTime: 65
 totalTime: 80
 difficulty: medium
 tags: ["ree", "wild", "sous-vide", "zoete aardappel", "prei", "zwarte knoflook", "wildjus"]
-images: []
+images: ["reeenbiefstuk-zwarte-knoflookjus.jpg"]
 cookedOn: ["2026-12-26"]
 createdAt: "2026-12-26"
 sources:
