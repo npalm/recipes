@@ -1,14 +1,14 @@
 ---
 title: "Scallops with doenjang beurre blanc"
 slug: "scallops-doenjang-beurre-blanc"
-status: draft
+status: published
 servings: 2
 prepTime: 25
 cookTime: 25
 totalTime: 50
 difficulty: medium
 tags: ["scallops", "doenjang", "corn", "ginger"]
-images: []
+images: ["coquilles-doenjang-beurre-blanc.png"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:

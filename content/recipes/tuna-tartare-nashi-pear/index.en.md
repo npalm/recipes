@@ -1,7 +1,7 @@
 ---
 title: "Tuna tartare with nashi pear"
 slug: "tuna-tartare-nashi-pear"
-status: draft
+status: published
 servings: 2
 prepTime: 30
 cookTime: 5

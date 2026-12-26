@@ -1,14 +1,14 @@
 ---
 title: "Coquilles met doenjang-beurre blanc"
 slug: "scallops-doenjang-beurre-blanc"
-status: draft
+status: published
 servings: 2
 prepTime: 25
 cookTime: 25
 totalTime: 50
 difficulty: medium
 tags: ["coquilles", "doenjang", "maïs", "gember"]
-images: []
+images: ["coquilles-doenjang-beurre-blanc.png"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
