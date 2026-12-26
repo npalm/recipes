@@ -40,7 +40,7 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 
 1. Dep de schijven droog en kruid licht met zeezout en zwarte peper.
 2. Vacumeer de schijven in één laag met de rozemarijn en tijm.
-3. De gekozen rosé bereiding is 60 minuten in een voorverwarmd waterbad van 55 °C, voor schijven van circa 2,5 cm dik. Dit is een culinaire bereiding en geen gevalideerde pasteurisatiemethode voor wild. Zie de veiligheidsnotitie hieronder. De werkelijke opwarmtijd hangt af van de vorm en starttemperatuur.
+3. De gekozen rosé bereiding is 60 minuten in een voorverwarmd waterbad van 55 °C, voor schijven van circa 2,5 cm dik. Dit is een culinaire bereiding en geen gevalideerde pasteurisatiemethode voor wild. De werkelijke opwarmtijd hangt af van de vorm en starttemperatuur.
 4. Maak de crème, prei en jus terwijl het vlees gaart.
 5. Neem de schijven na het garen uit de zak, verwijder de kruiden en dep het vlees zeer goed droog.
 6. Verhit de olie in een hete koekenpan, bak de schijven aan beide zijden zeer kort voor een goudbruine korst en voeg de roomboter op het einde toe. Bedruip kort en serveer direct na de vereiste rusttijd van de gekozen garing.
@@ -110,4 +110,3 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 - Voor kleine porties is 140 g ree voldoende voor twee personen als onderdeel van een meer-gangendiner.
 - De jusbasis is vooraf te maken. Monteer de koude boter pas vlak voor het serveren.
 - De crème moet glad en stevig zijn. Voeg daarom niet alle room ineens toe.
-- Voedselveiligheid: 60 minuten op 55 °C bij een dikte van 2,5 cm biedt geen zekerheid dat de kern volledig op temperatuur is of dat het vlees voldoende gepasteuriseerd is. Wild kan ook inwendig parasieten bevatten. Gebruik voor een conservatievere sous-videbereiding een bad van 64 °C en controleer met een geschikte thermometer dat de kern na het opwarmen minimaal 18 minuten op minstens 63 °C blijft, conform de conservatieve variant uit het oorspronkelijke Niek Kookt-recept. Houd rekening met een langere bereidingstijd en een minder uitgesproken rosé resultaat. Serveer bij twijfel over de herkomst of aan kwetsbare eters uitsluitend volledig doorgegaard wild.

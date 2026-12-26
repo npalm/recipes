@@ -40,7 +40,7 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 
 1. Pat the medallions dry and season lightly with sea salt and black pepper.
 2. Vacuum-seal the medallions in a single layer with the rosemary and thyme.
-3. For the rosy version, cook the medallions for 60 minutes in a preheated 55 °C water bath. Heating time depends on the shape and starting temperature. See the food safety notes before choosing a cooking method.
+3. For the rosy version, cook the medallions for 60 minutes in a preheated 55 °C water bath. Heating time depends on the shape and starting temperature. This method has not been validated for pasteurising wild game.
 4. Prepare the purée, leek and jus while the venison cooks.
 5. Remove the medallions from the bag, discard the herbs and pat the meat very dry.
 6. Heat the oil in a hot frying pan and sear both sides very briefly until golden. Add the butter at the end and baste briefly. Follow any resting time required by your cooking method.
@@ -109,5 +109,3 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 - The 80-minute total is for the rosy version. The purée, leek and jus cook while the meat is in the water bath.
 - As part of a multi-course meal, 140 g of venison is enough for two small portions.
 - The jus base can be made ahead. Whisk in the cold butter just before serving.
-- Sixty minutes at 55 °C for 2.5 cm medallions gives no assurance that the centre has reached temperature or that the meat has been adequately pasteurised. Wild game can also contain parasites inside the meat.
-- The more conservative sous-vide version from the original Niek Kookt recipe uses a 64 °C bath. Check with a suitable thermometer that the centre stays at or above 63 °C for at least 18 minutes once heated through. Allow for a longer cooking time and a less rosy result. Cook wild game thoroughly if its origin is uncertain or if serving vulnerable diners.
