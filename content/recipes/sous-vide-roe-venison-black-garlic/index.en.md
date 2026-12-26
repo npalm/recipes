@@ -103,22 +103,9 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 5. Balance the reduced jus with light soy sauce and rice vinegar to taste.
 6. Take the pan off the heat and whisk in the ice-cold butter in small pieces. Keep warm without bringing it back to a boil.
 
-### Plating
-
-#### Ingredients
-
-- Black sesame seeds to taste, optional
-
-#### Instructions
-
-1. Warm two flat plates. Green ceramic sets off the orange purée.
-2. Slice the venison thickly and arrange it in two groups per plate.
-3. Pipe two rosettes of sweet potato purée onto each plate and place three leek rounds between them, caramelised side up.
-4. Spoon about 15–20 ml of black garlic jus over the meat on each plate.
-5. If desired, scatter a few black sesame seeds over the purée and serve immediately.
-
 ## Notes
 
+- To serve, slice the venison thickly and arrange it in two groups per warm plate. Pipe two sweet potato purée rosettes onto each plate and place three leek rounds between them, caramelised side up. Spoon about 15–20 ml of black garlic jus over the meat on each plate. If desired, scatter a few black sesame seeds over the purée and serve immediately. Green ceramic sets off the orange purée.
 - The 80-minute total is for the rosy version. The purée, leek and jus cook while the meat is in the water bath.
 - As part of a multi-course meal, 140 g of venison is enough for two small portions.
 - The jus base can be made ahead. Whisk in the cold butter just before serving.

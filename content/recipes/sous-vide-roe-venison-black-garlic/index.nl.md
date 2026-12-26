@@ -103,22 +103,9 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 5. Breng de geconcentreerde jus naar smaak op balans met sojasaus en rijstazijn.
 6. Haal van het vuur en klop de ijskoude boter in kleine stukjes door de jus. Houd warm zonder opnieuw te laten koken.
 
-### Bordopmaak
-
-#### Ingrediënten
-
-- Zwart sesamzaad naar smaak, optioneel
-
-#### Bereiding
-
-1. Verwarm twee platte borden. Op groen keramiek komt de oranje crème mooi uit.
-2. Snijd de ree in dikke plakjes en schik ze in twee groepjes per bord.
-3. Spuit op elk bord twee rozetjes zoeteaardappelcrème en plaats er drie preicilinders tussen, met de gekaramelliseerde snijkant naar boven.
-4. Lepel per bord circa 15–20 ml zwarte-knoflookjus over het vlees.
-5. Strooi desgewenst enkele zwarte sesamzaadjes over de crème en serveer direct.
-
 ## Notities
 
+- Bordopmaak: snijd de ree in dikke plakjes en schik ze in twee groepjes per warm bord. Spuit er twee rozetjes zoeteaardappelcrème bij en zet er drie preicilinders tussen, met de gekaramelliseerde kant naar boven. Lepel per bord circa 15–20 ml zwarte-knoflookjus over het vlees. Strooi desgewenst enkele zwarte sesamzaadjes over de crème en serveer direct. Op groen keramiek komt de oranje crème mooi uit.
 - De totale tijd van 80 minuten geldt voor de rosé variant. Maak de crème, prei en jus terwijl het vlees in het waterbad ligt.
 - Voor kleine porties is 140 g ree voldoende voor twee personen als onderdeel van een meer-gangendiner.
 - De jusbasis is vooraf te maken. Monteer de koude boter pas vlak voor het serveren.
