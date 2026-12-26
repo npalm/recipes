@@ -8,7 +8,7 @@ cookTime: 155
 totalTime: 180
 difficulty: hard
 tags: ["hert", "sous-vide", "shiitake", "zwarte knoflook"]
-images: ["hertenrack-zoetzure-shiitake.jpg"]
+images: ["hertenrack-zoetzure-shiitake-enhanced-48e7e027-a9c5-41fc-91e9-84d0936c3028.jpg"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
@@ -100,7 +100,7 @@ Sous-vide hertenrack met geroosterde zoeteaardappelcrème, zoetzure shiitake en 
 
 1. Breng azijn, water, suiker, soja en gember aan de kook.
 2. Verwijder harde steeltjes; halveer eventueel grotere hoedjes. Laat enkele minuten zachtjes in het mengsel koken tot gaar.
-3. Laat afkoelen in de marinade en bewaar afgedekt gekoeld.
+3. Laat afkoelen in de marinade.
 4. Verwarm de gare, zoetzure shiitake vlak voor het uitserveren zachtjes in een pannetje met een klein beetje marinade tot circa 40–45 °C. Laat ze niet opnieuw koken of lauwwarm staan. Laat goed uitlekken en dep zo nodig de onderkant droog; serveer direct.
 
 ### Bordopmaak
@@ -114,4 +114,4 @@ Sous-vide hertenrack met geroosterde zoeteaardappelcrème, zoetzure shiitake en 
 
 - De bereiding op 55 °C brengt het vlees op temperatuur. Deze methode is niet gevalideerd voor het pasteuriseren van hert. Kies bij twijfel over de herkomst of voor kwetsbare eters een volledig doorgegaarde bereiding.
 - Voor de conservatievere sous-videvariant stel je het bad in op 64 °C. Controleer met een geschikte thermometer dat de kern na het opwarmen minstens 18 minuten op minimaal 63 °C blijft. Het resultaat is eerder medium dan rosé. Stem af met je wildleverancier.
-- Maak de jusbasis zonder monteerboter, zoeteaardappelcrème en shiitake desgewenst een dag van tevoren. Koel snel en bewaar afzonderlijk bij 4 °C.
+- Maak de jusbasis zonder monteerboter, zoeteaardappelcrème en shiitake desgewenst een dag van tevoren.

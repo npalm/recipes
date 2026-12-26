@@ -8,7 +8,7 @@ cookTime: 155
 totalTime: 180
 difficulty: hard
 tags: ["venison", "sous vide", "shiitake", "black garlic"]
-images: ["hertenrack-zoetzure-shiitake.jpg"]
+images: ["hertenrack-zoetzure-shiitake-enhanced-48e7e027-a9c5-41fc-91e9-84d0936c3028.jpg"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
@@ -99,7 +99,7 @@ Sous-vide venison rack with roasted sweet potato purée, sweet-and-sour shiitake
 
 1. Bring the vinegar, water, sugar, soy sauce and ginger to a boil.
 2. Remove tough stems and halve larger caps if needed. Simmer the caps in the marinade for a few minutes until cooked through.
-3. Cool the mushrooms in the marinade, cover and refrigerate.
+3. Cool the mushrooms in the marinade.
 4. Just before serving, gently warm the mushrooms in a little marinade to about 40–45 °C. Drain well and pat the undersides dry if needed. Serve immediately.
 
 ### To serve
@@ -113,4 +113,4 @@ Sous-vide venison rack with roasted sweet potato purée, sweet-and-sour shiitake
 
 - The 55 °C method brings the meat to temperature. It has not been validated to pasteurise venison. If unsure of the provenance or cooking for people at higher risk of foodborne illness, choose a fully cooked preparation.
 - For the more conservative sous-vide method, set the bath to 64 °C and use a suitable thermometer to check that the centre stays at or above 63 °C for at least 18 minutes after heating up. Expect a medium finish. Check with your game supplier.
-- You can make the jus base without the finishing butter, the sweet potato purée and the shiitake a day ahead. Cool promptly and refrigerate separately at 4 °C.
+- You can make the jus base without the finishing butter, the sweet potato purée and the shiitake a day ahead.

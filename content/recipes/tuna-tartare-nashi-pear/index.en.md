@@ -8,7 +8,7 @@ cookTime: 5
 totalTime: 35
 difficulty: medium
 tags: ["tuna", "nashi pear", "wasabi", "nori"]
-images: ["tonijntartaar-nashi-peer.jpg"]
+images: ["tonijntartaar-nashi-peer-enhanced-1aa75949-bf9d-412c-93c5-ab3e78c554c3.jpg"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
@@ -34,7 +34,7 @@ Tuna tartare with crisp nashi pear, coriander oil and dots of wasabi mayonnaise,
 
 #### Instructions
 
-1. Mix the soy sauce, rice vinegar, 2–3 ml lime juice and ginger. Taste, cover and refrigerate.
+1. Mix the soy sauce, rice vinegar, 2–3 ml lime juice and ginger. Taste and set aside.
 2. Just before serving, pat the tuna dry with clean paper towels and dice it into 4–5 mm cubes. Peel the pear if needed, dice it to the same size and reserve a few pieces for serving.
 3. Toss the tuna with a modest amount of diced pear and just enough dressing to coat. Taste and add salt only if needed. Serve immediately.
 
@@ -48,7 +48,7 @@ Tuna tartare with crisp nashi pear, coriander oil and dots of wasabi mayonnaise,
 #### Instructions
 
 1. Wash and thoroughly dry the coriander. Blend it with the peanut oil for about 1 minute.
-2. Strain through a fine sieve or coffee filter. Cover, refrigerate and use the same day.
+2. Strain through a fine sieve or coffee filter. Use the oil the same day.
 
 ### Wasabi mayonnaise
 
@@ -62,7 +62,7 @@ Tuna tartare with crisp nashi pear, coriander oil and dots of wasabi mayonnaise,
 #### Instructions
 
 1. Mix the mayonnaise with the wasabi and a few drops of yuzu juice until smooth. Taste and add a little light soy sauce if desired.
-2. Transfer to a small squeeze bottle or piping bag and refrigerate, covered, until serving.
+2. Transfer to a small squeeze bottle or piping bag.
 
 ### Rice paper and nori crisp
 
@@ -85,7 +85,3 @@ Tuna tartare with crisp nashi pear, coriander oil and dots of wasabi mayonnaise,
 
 1. Loosely shape the tartare on each chilled plate using a ring about 4–5 cm wide.
 2. Arrange a few cubes of pear, drops of coriander oil and three to five small dots of wasabi mayonnaise around the tartare. Stand a rice paper crisp in the tartare just before serving.
-
-## Notes
-
-- Keep the tuna at 4 °C until needed and prevent cross-contamination. People at higher risk of foodborne illness should avoid raw fish.

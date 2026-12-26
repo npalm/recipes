@@ -34,7 +34,7 @@ Seared scallops on a smooth roasted corn purée with Korean doenjang beurre blan
 
 1. Pat the corn dry. Heat the oil in a frying pan and roast the corn over high heat until browned in spots.
 2. Set aside a few kernels for serving. Add the butter and cream to the remaining corn and simmer briefly.
-3. Blend until very smooth, pass through a fine sieve and season with salt. Add a splash of water if needed. If making ahead, cool quickly and refrigerate. Reheat thoroughly before serving and hold at 60–65 °C.
+3. Blend until very smooth, pass through a fine sieve and season with salt. Add a splash of water if needed. Reheat thoroughly before serving and hold at 60–65 °C.
 
 ### Doenjang beurre blanc
 
@@ -49,7 +49,7 @@ Seared scallops on a smooth roasted corn purée with Korean doenjang beurre blan
 
 #### Instructions
 
-1. Reduce the sake, vinegar and shallot to about 15 ml. Strain and refrigerate the reduction if making ahead.
+1. Reduce the sake, vinegar and shallot to about 15 ml. Strain the reduction.
 2. Warm the reduction and cream in a small saucepan over low heat. Dissolve the doenjang in the liquid, starting with less if desired. Taste for salt.
 3. Whisk in the cold butter a little at a time, taking the pan off the heat as needed. Do not let the sauce boil. Strain if desired and hold only briefly at about 45–50 °C before serving.
 
@@ -63,7 +63,7 @@ Seared scallops on a smooth roasted corn purée with Korean doenjang beurre blan
 #### Instructions
 
 1. Slice the ginger and warm it gently in the oil for about 5 minutes without letting it burn.
-2. Let steep briefly, strain through a fine sieve and cool. Refrigerate and use the same day.
+2. Let steep briefly, strain through a fine sieve and cool. Use the oil the same day.
 
 ### Crisp leek
 

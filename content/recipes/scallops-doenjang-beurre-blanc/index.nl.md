@@ -34,7 +34,7 @@ Gebakken coquilles op zachte crème van geroosterde maïs, met doenjang-beurre b
 
 1. Dep de maïskorrels droog. Rooster in een hete koekenpan met olie tot de korrels op meerdere plekken bruin kleuren.
 2. Houd enkele korrels apart voor opmaak. Voeg boter en room toe aan de rest en laat kort zachtjes pruttelen.
-3. Mix zeer glad, passeer door een fijne zeef en breng op smaak met zout. Voeg zo nodig een scheutje water toe. Koel snel indien je de crème vooraf maakt en bewaar gekoeld. Verwarm vlak voor het serveren door en door en houd op 60–65 °C.
+3. Mix zeer glad, passeer door een fijne zeef en breng op smaak met zout. Voeg zo nodig een scheutje water toe. Verwarm vlak voor het serveren door en door en houd op 60–65 °C.
 
 ### Doenjang-beurre blanc
 
@@ -49,7 +49,7 @@ Gebakken coquilles op zachte crème van geroosterde maïs, met doenjang-beurre b
 
 #### Bereiding
 
-1. Reduceer sake, azijn en sjalot tot circa 15 ml. Zeef de reductie en bewaar zo nodig in de koelkast.
+1. Reduceer sake, azijn en sjalot tot circa 15 ml. Zeef de reductie.
 2. Verwarm de reductie en room in een klein pannetje op laag vuur.
 3. Los de doenjang erin op, begin eventueel met minder en proef op zout.
 4. Klop de koude boter in kleine porties door de warme reductie. Haal de pan zo nodig van het vuur om te voorkomen dat de saus kookt.
@@ -65,7 +65,7 @@ Gebakken coquilles op zachte crème van geroosterde maïs, met doenjang-beurre b
 #### Bereiding
 
 1. Verwarm de olie zachtjes met in plakjes gesneden gember circa 5 minuten; niet laten verbranden.
-2. Laat kort trekken, zeef fijn en koel af. Bewaar gekoeld en gebruik dezelfde dag.
+2. Laat kort trekken, zeef fijn en koel af. Gebruik de olie dezelfde dag.
 
 ### Krokante prei
 

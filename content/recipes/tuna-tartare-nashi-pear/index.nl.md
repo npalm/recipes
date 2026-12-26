@@ -8,7 +8,7 @@ cookTime: 5
 totalTime: 35
 difficulty: medium
 tags: ["tonijn", "nashi-peer", "wasabi", "nori"]
-images: ["tonijntartaar-nashi-peer.jpg"]
+images: ["tonijntartaar-nashi-peer-enhanced-1aa75949-bf9d-412c-93c5-ab3e78c554c3.jpg"]
 cookedOn: ["2026-12-25"]
 createdAt: "2026-12-26"
 sources:
@@ -34,7 +34,7 @@ Tonijntartaar met knapperige nashi-peer, korianderolie en stippen wasabimayonais
 
 #### Bereiding
 
-1. Meng soja, rijstazijn, 2–3 ml limoensap en gember. Proef, dek af en bewaar in de koelkast.
+1. Meng soja, rijstazijn, 2–3 ml limoensap en gember. Proef en zet apart.
 2. Dep de tonijn droog met schoon keukenpapier en snijd in blokjes van circa 4–5 mm.
 3. Schil de peer zo nodig en snijd in even kleine blokjes. Houd een paar blokjes apart voor de opmaak.
 4. Meng de tonijn en een bescheiden hoeveelheid peer losjes met net genoeg dressing. Proef en voeg alleen indien nodig zout toe.
@@ -50,7 +50,7 @@ Tonijntartaar met knapperige nashi-peer, korianderolie en stippen wasabimayonais
 #### Bereiding
 
 1. Mix de gewassen, goed droge koriander met de arachideolie ongeveer 1 minuut fijn.
-2. Passeer door een fijne zeef of koffiefilter. Bewaar afgedekt en gekoeld; gebruik dezelfde dag.
+2. Passeer door een fijne zeef of koffiefilter. Gebruik de olie dezelfde dag.
 
 ### Wasabimayonaise
 
@@ -64,7 +64,7 @@ Tonijntartaar met knapperige nashi-peer, korianderolie en stippen wasabimayonais
 #### Bereiding
 
 1. Meng de mayonaise met wasabi en enkele druppels yuzusap tot glad. Proef en voeg alleen indien gewenst een beetje lichte sojasaus toe.
-2. Doe in een klein spuitflesje of spuitzakje en bewaar afgedekt in de koelkast tot het uitserveren.
+2. Doe in een klein spuitflesje of spuitzakje.
 
 ### Krokant van rijst en nori
 
@@ -87,7 +87,3 @@ Tonijntartaar met knapperige nashi-peer, korianderolie en stippen wasabimayonais
 
 1. Gebruik een koud plat bord. Vorm de tartaar losjes in een ronde ring van circa 4–5 cm.
 2. Verdeel een paar blokjes peer, druppels korianderolie en drie tot vijf kleine stippen wasabimayonaise rondom. Zet een rijst-norikrokant rechtop in de tartaar, pas vlak voor serveren.
-
-## Notities
-
-- Houd de tonijn tot gebruik bij 4 °C en voorkom kruisbesmetting. Rauwe vis wordt afgeraden voor kwetsbare groepen.
