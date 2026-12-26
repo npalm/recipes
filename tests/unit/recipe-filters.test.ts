@@ -472,6 +472,30 @@ describe('filterRecipeCards', () => {
   });
 });
 
+describe('sort by latest cooking date', () => {
+  const dates = [
+    { createdAt: '2026-12-27', cookedOn: ['2026-12-25'] },
+    { createdAt: '2026-12-25', cookedOn: ['2026-12-26', '2026-12-23'] },
+    { createdAt: '2026-12-24' },
+    { createdAt: '2026-12-27', cookedOn: [] },
+  ];
+  const sort: RecipeSort = { field: 'latestCooked', direction: 'desc' };
+
+  it('sorts full recipes by the most recent cooking date or creation date', () => {
+    const recipes = mockRecipes.map((recipe, index) => ({ ...recipe, ...dates[index] }));
+
+    expect(sortRecipes(recipes, sort).map(recipe => recipe.slug))
+      .toEqual([recipes[3].slug, recipes[1].slug, recipes[0].slug, recipes[2].slug]);
+  });
+
+  it('uses the same order for recipe cards on the homepage', () => {
+    const cards = mockRecipeCards.map((card, index) => ({ ...card, ...dates[index] }));
+
+    expect(sortRecipeCards(cards, sort).map(card => card.slug))
+      .toEqual([cards[3].slug, cards[1].slug, cards[0].slug, cards[2].slug]);
+  });
+});
+
 describe('sortRecipes', () => {
   describe('sort by title', () => {
     it('sorts by title ascending (A-Z)', () => {
