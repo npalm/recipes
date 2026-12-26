@@ -145,6 +145,7 @@ export function recipeToCard(recipe: Recipe): RecipeCard {
     images: recipe.images,
     status: recipe.status,
     createdAt: recipe.createdAt,
+    cookedOn: recipe.cookedOn,
   };
 }
 

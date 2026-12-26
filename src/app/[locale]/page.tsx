@@ -43,7 +43,7 @@ export default async function HomePage({ params }: Props) {
   const recipeService = createRecipeService(locale);
   const recipes = await recipeService.getRecipeCards(
     { status: ['published'] },
-    { field: 'createdAt', direction: 'desc' }
+    { field: 'latestCooked', direction: 'desc' }
   );
 
   const highlights = await getHomeHighlights(recipes);

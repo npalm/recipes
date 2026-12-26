@@ -116,6 +116,14 @@ export function filterRecipeCards(
   });
 }
 
+function latestCookedTimestamp(recipe: Pick<RecipeCard, 'cookedOn' | 'createdAt'>): number {
+  const latestDate = recipe.cookedOn?.reduce(
+    (latest, date) => date > latest ? date : latest,
+    ''
+  );
+  return Date.parse(latestDate || recipe.createdAt);
+}
+
 /**
  * Sort recipes by specified field and direction
  */
@@ -133,6 +141,9 @@ export function sortRecipes(recipes: Recipe[], sort: RecipeSort): Recipe[] {
       case 'createdAt':
         comparison =
           new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+        break;
+      case 'latestCooked':
+        comparison = latestCookedTimestamp(a) - latestCookedTimestamp(b);
         break;
       case 'totalTime':
         const aTime = a.totalTime ?? a.prepTime + a.cookTime;
@@ -171,6 +182,9 @@ export function sortRecipeCards(
       case 'createdAt':
         comparison =
           new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+        break;
+      case 'latestCooked':
+        comparison = latestCookedTimestamp(a) - latestCookedTimestamp(b);
         break;
       case 'totalTime':
         comparison = a.totalTime - b.totalTime;
