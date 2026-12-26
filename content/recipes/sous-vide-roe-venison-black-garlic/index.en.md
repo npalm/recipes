@@ -8,7 +8,7 @@ cookTime: 65
 totalTime: 80
 difficulty: medium
 tags: ["roe venison", "game", "sous-vide", "sweet potato", "leek", "black garlic", "game jus"]
-images: ["reeenbiefstuk-zwarte-knoflookjus.jpg"]
+images: ["reeenbiefstuk-zwarte-knoflookjus-enhanced-23e5a0f6-434f-498b-b4fd-9e05d929347d.jpg"]
 cookedOn: ["2026-12-26"]
 createdAt: "2026-12-26"
 sources:

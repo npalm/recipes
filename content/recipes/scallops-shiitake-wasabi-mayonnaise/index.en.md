@@ -8,7 +8,7 @@ cookTime: 10
 totalTime: 45
 difficulty: medium
 tags: ["scallops", "shiitake", "wasabi", "nori", "black sesame", "japanese"]
-images: ["coquilles-shiitake-wasabimayonaise.jpg"]
+images: ["coquilles-shiitake-wasabimayonaise-enhanced-f6d52923-3e4e-402f-b4ac-d7e3feac6658.jpg"]
 cookedOn: ["2026-12-26"]
 createdAt: "2026-12-26"
 ---
