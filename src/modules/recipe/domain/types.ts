@@ -120,6 +120,7 @@ export interface RecipeCard {
   imageDimensions?: { width: number; height: number };
   status: RecipeStatus;
   createdAt: string;
+  cookedOn?: string[];
 }
 
 /**
@@ -136,7 +137,7 @@ export interface RecipeFilters {
 /**
  * Recipe sort options
  */
-export type RecipeSortField = 'title' | 'createdAt' | 'totalTime' | 'difficulty';
+export type RecipeSortField = 'title' | 'createdAt' | 'latestCooked' | 'totalTime' | 'difficulty';
 export type SortDirection = 'asc' | 'desc';
 
 export interface RecipeSort {
