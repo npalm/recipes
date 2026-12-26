@@ -44,7 +44,6 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 4. Prepare the purée, leek and jus while the venison cooks.
 5. Remove the medallions from the bag, discard the herbs and pat the meat very dry.
 6. Heat the oil in a hot frying pan and sear both sides very briefly until golden. Add the butter at the end and baste briefly. Follow any resting time required by your cooking method.
-7. Slice if desired and divide the three medallions evenly between two plates.
 
 ### Sweet potato purée
 
@@ -62,7 +61,7 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 2. Drain and let the excess steam escape briefly.
 3. Mash the warm sweet potato with the butter, adding just enough cream a little at a time.
 4. Blend until smooth with a stick blender and season with sea salt and a little white pepper. Pass through a fine sieve if desired.
-5. Keep the purée firm enough to shape into a quenelle. Reheat gently before serving if needed.
+5. Keep the purée firm enough to pipe. Reheat gently before serving if needed.
 
 ### Pan-fried leek
 
@@ -106,12 +105,17 @@ A small main course of rosy roe venison, silky sweet potato purée and golden pa
 
 ### Plating
 
+#### Ingredients
+
+- Black sesame seeds to taste, optional
+
 #### Instructions
 
-1. Warm two flat plates and shape a small quenelle of sweet potato purée on each.
-2. Arrange the venison at an angle beside or partly against the purée.
-3. Set a few leek rounds beside the meat with the caramelised side facing up.
-4. Spoon about 15–20 ml of jus around and partly under the meat on each plate. Serve immediately.
+1. Warm two flat plates. Green ceramic sets off the orange purée.
+2. Slice the venison thickly and arrange it in two groups per plate.
+3. Pipe two rosettes of sweet potato purée onto each plate and place three leek rounds between them, caramelised side up.
+4. Spoon about 15–20 ml of black garlic jus over the meat on each plate.
+5. If desired, scatter a few black sesame seeds over the purée and serve immediately.
 
 ## Notes
 

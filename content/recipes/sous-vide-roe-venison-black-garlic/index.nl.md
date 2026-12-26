@@ -44,7 +44,6 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 4. Maak de crème, prei en jus terwijl het vlees gaart.
 5. Neem de schijven na het garen uit de zak, verwijder de kruiden en dep het vlees zeer goed droog.
 6. Verhit de olie in een hete koekenpan, bak de schijven aan beide zijden zeer kort voor een goudbruine korst en voeg de roomboter op het einde toe. Bedruip kort en serveer direct na de vereiste rusttijd van de gekozen garing.
-7. Snijd de ree indien gewenst in plakjes en verdeel de drie schijven gelijkmatig over de twee borden.
 
 ### Zoeteaardappelcrème
 
@@ -62,7 +61,7 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 2. Giet af en laat kort uitdampen.
 3. Pureer de warme blokjes met roomboter en voeg stapsgewijs net voldoende room toe.
 4. Mix glad met een staafmixer en breng op smaak met zout en een beetje witte peper. Passeer eventueel door een fijne zeef.
-5. Houd de crème voldoende stevig om een quenelle te vormen. Verwarm zo nodig zachtjes vlak voor het uitserveren.
+5. Houd de crème stevig genoeg om op te spuiten. Verwarm zo nodig zachtjes vlak voor het uitserveren.
 
 ### Gebakken prei
 
@@ -106,13 +105,17 @@ Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrè
 
 ### Bordopmaak
 
+#### Ingrediënten
+
+- Zwart sesamzaad naar smaak, optioneel
+
 #### Bereiding
 
-1. Verwarm twee platte borden. Vorm op ieder bord een kleine quenelle zoeteaardappelcrème.
-2. Schik de ree schuin naast of gedeeltelijk tegen de crème.
-3. Plaats enkele gebakken preicilinders naast het vlees, met de gekaramelliseerde snijkant naar boven.
-4. Lepel per bord circa 15–20 ml zwarte-knoflookjus gedeeltelijk langs en onder het vlees.
-5. Serveer direct.
+1. Verwarm twee platte borden. Op groen keramiek komt de oranje crème mooi uit.
+2. Snijd de ree in dikke plakjes en schik ze in twee groepjes per bord.
+3. Spuit op elk bord twee rozetjes zoeteaardappelcrème en plaats er drie preicilinders tussen, met de gekaramelliseerde snijkant naar boven.
+4. Lepel per bord circa 15–20 ml zwarte-knoflookjus over het vlees.
+5. Strooi desgewenst enkele zwarte sesamzaadjes over de crème en serveer direct.
 
 ## Notities
 
