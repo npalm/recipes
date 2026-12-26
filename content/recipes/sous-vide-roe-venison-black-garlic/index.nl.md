@@ -1,5 +1,5 @@
 ---
-title: "Reeënbiefstuk sous-vide met zwarte-knoflookjus"
+title: "Reebiefstuk sous-vide met zwarte-knoflookjus"
 slug: "sous-vide-roe-venison-black-garlic"
 status: published
 servings: 2
@@ -20,15 +20,15 @@ sources:
     url: "https://extension.psu.edu/proper-processing-of-wild-game-and-fish"
 ---
 
-Een klein wildgerecht met rosé reeënbiefstuk, fluweelzachte zoeteaardappelcrème en goudbruin gebakken prei. Een geconcentreerde wildjus met zwarte knoflook, sake en een subtiele toets vijfkruidenpoeder geeft het gerecht diepte.
+Een klein wildgerecht met rosé reebiefstuk, fluweelzachte zoeteaardappelcrème en goudbruin gebakken prei. Een geconcentreerde wildjus met zwarte knoflook, sake en een subtiele toets vijfkruidenpoeder geeft het gerecht diepte.
 
 ## Onderdelen
 
-### Reeënbiefstuk sous-vide
+### Reebiefstuk sous-vide
 
 #### Ingrediënten
 
-- 140 g reeënbiefstuk, in 3 schijven van circa 2,5 cm dik {scale}
+- 140 g reebiefstuk, in 3 schijven van circa 2,5 cm dik {scale}
 - 1 klein takje verse rozemarijn {scale}
 - 1 takje verse tijm {scale}
 - 5 ml neutrale olie {scale}
